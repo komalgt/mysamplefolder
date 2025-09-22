@@ -1,0 +1,23 @@
+{
+  "name": "mysamplefolder",
+  "version": "1.0.0",
+  "description": "for project",
+  "main": "index.js",
+  "scripts": {
+    "test": "command to run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/komalgt/samplerepo.git"
+  },
+  "keywords": [
+    "for",
+    "project"
+  ],
+  "author": "komal",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/komalgt/samplerepo/issues"
+  },
+  "homepage": "https://github.com/komalgt/samplerepo#readme"
+}
