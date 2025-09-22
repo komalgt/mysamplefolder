@@ -16,9 +16,8 @@ build:
   - echo Running tests...
       - npm test
     - echo Build phase started...
-    - npm run build   # or your build command
+    - npm run build   
 
 artifacts:
   files:
     - '**/*'
-  discard-paths: yes
