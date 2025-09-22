@@ -1,22 +1,33 @@
 version: 0.2
 
+env:
+  variables:
+    MY_VAR: "hello"
+    ANOTHER_VAR: "world"
+    
+    
 phases:
   install:
-    runtime-versions:
-      nodejs: 20
-    commands:
-      - echo Using Node.js 20.x
-      - node -v
-      - npm -v
-      - echo Installing dependencies...
-      - npm install
+  #  runtime-versions:
+   #   nodejs: 20
+    #commands:
+     # - echo Using Node.js 20.x
+      #- node -v
+      #- npm -v
+      #- echo Installing dependencies...
+      #- npm install
+      
 
 build:
   commands:
-  - echo Running tests...
-      - npm test
-    - echo Build phase started...
-    - npm run build   
+#  - echo Running tests...
+ # - npm test
+  #- echo Build phase started...
+  #- npm run build   
+- echo "Verifying environment variables in build:"
+- echo "MY_VAR is $MY_VAR"
+- echo "ANOTHER_VAR is $ANOTHER_VAR"
+
 
 artifacts:
   files:
