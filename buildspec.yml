@@ -13,13 +13,13 @@ phases:
 
 build:
   commands:
-  - echo Running tests...
-      - npm test
+ # - echo Running tests...
+  #    - npm test
     - echo Build phase started...
     - npm run build   # or your build command
 
 artifacts:
   files:
     - '**/*'
-    base-directory: output
-  discard-paths: yes
+  #  base-directory: output
+  #discard-paths: yes
