@@ -1,13 +1,26 @@
-version: 0.2
-
+version: 0.2    
+    
 phases:
   install:
+   runtime-versions:
+      nodejs: 20
     commands:
-      - echo "Loading environment variables from myenv.sh..."
-      - source ./myenv.sh   # load all exports into environment
+      - echo Using Node.js 20.x
+      - node -v
+      - npm -v
+      - echo Installing dependencies...
+      - npm install
+      
 
-  build:
-    commands:
-      - echo "Verifying environment variables..."
-      - echo "MY_VAR = $MY_VAR"
-      - echo "API_KEY = $API_KEY"
+build:
+  commands:
+  - echo Running tests...
+  - npm test
+  - echo Build phase started...
+  - npm run build   
+
+
+
+artifacts:
+  files:
+    - '**/*'
