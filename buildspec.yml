@@ -2,20 +2,26 @@ version: 0.2
 
 phases:
   install:
-    runtime-versions:
-      nodejs: 20
     commands:
-      - echo Using Node.js 20.x
-      - node -v
-      - npm -v
       - echo Installing dependencies...
       - npm install
-
+  pre_build:
+    commands:
+      - echo Running pre-build checks...
+      - npm run lint
   build:
     commands:
       - echo Running tests...
       - npm test
+      - echo Packaging build artifacts...
+      - npm run build
+  post_build:
+    commands:
+      - echo Build completed on `date`
 
 artifacts:
   files:
-    - '**/*'
+    - build/**/*
+    - package.json
+    - README.md
+  discard-paths: yes
