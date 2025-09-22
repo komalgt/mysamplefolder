@@ -4,11 +4,10 @@ phases:
   install:
     commands:
       - echo "Loading environment variables from myenv.sh..."
-      - source myenv.sh   # load all exports into environment
+      - source ./myenv.sh   # load all exports into environment
 
   build:
     commands:
       - echo "Verifying environment variables..."
       - echo "MY_VAR = $MY_VAR"
       - echo "API_KEY = $API_KEY"
-      - echo "STAGE = $STAGE"
