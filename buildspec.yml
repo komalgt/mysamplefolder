@@ -21,5 +21,5 @@ build:
 artifacts:
   files:
     - '**/*'
-  #  base-directory: output
-  #discard-paths: yes
+  base-directory: output
+  discard-paths: yes
