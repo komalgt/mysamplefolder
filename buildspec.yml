@@ -11,16 +11,11 @@ phases:
       - echo Installing dependencies...
       - npm install
       
-
 build:
   commands:
   - echo Running tests...
-  - npm test
-  - echo Build phase started...
-  - npm run build   
-
-
-
+  - npm test 
+  
 artifacts:
   files:
     - '**/*'
