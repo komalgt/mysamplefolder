@@ -13,8 +13,8 @@ phases:
 
 build:
   commands:
-    - echo Build phase started...
-    - npm run build   # or your build command
+    - echo Build phase starteddddd...
+    - npm run build   
 
 artifacts:
   files:
