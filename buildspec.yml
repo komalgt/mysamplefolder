@@ -14,10 +14,11 @@ phases:
 build:
   commands:
   - echo "Running tests..."
-      - npm test   # this runs the test script from package.json
-      - echo "Build and tests finished on `date`"
-    - echo Build phase started.
-    - npm run build   
+      - npm test
+       - echo Build phase started.
+    - npm run build 
+      - echo "Build and tests finished"
+     
 
 artifacts:
   files:
