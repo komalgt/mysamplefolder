@@ -2,24 +2,13 @@ version: 0.2
 
 phases:
   install:
-    runtime-versions:
-      nodejs: 22
     commands:
-      - echo Using Node.js 22.16
-      - node -v
-      - npm -v
-      - echo Installing dependencies...
-      - npm install
+      - echo "Loading environment variables from myenv.sh..."
+      - source ./myenv.sh   # load all exports into environment
 
-build:
-  commands:
-  - echo "Running tests..."
-      - npm test
-       - echo Build phase started.
-    - npm run build 
-      - echo "Build and tests finished"
-     
-
-artifacts:
-  files:
-    - '**/*'
+  build:
+    commands:
+      - echo "Verifying environment variables..."
+      - echo "MY_VAR = $MY_VAR"
+      - echo "API_KEY = $API_KEY"
+      - echo "STAGE = $STAGE"
