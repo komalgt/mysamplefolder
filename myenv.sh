@@ -1,3 +1,2 @@
 export MY_VAR="hELLOwORLD"
-export API_KEY=12345
-
+export API_KEY=123456789
